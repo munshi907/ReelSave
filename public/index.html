@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReelSave — Video Downloader for Facebook, Instagram, YouTube &amp; TikTok</title>
+  <meta name="description" content="Download videos from Facebook, Instagram, YouTube and TikTok for free. Paste a link, pick one of the two highest qualities available (up to 4K) and save the MP4 — no app or login needed.">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#downloader" data-i18n="a11y.skip">Skip to downloader</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="ReelSave">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#2fd16f"/>
+            <stop offset="1" stop-color="#128c45"/>
+          </linearGradient>
+        </defs>
+        <rect width="32" height="32" rx="9" fill="url(#brandGrad)"/>
+        <path d="M12.6 9.8v12.4c0 .7.8 1.1 1.4.8l10-6.2c.6-.4.6-1.2 0-1.6l-10-6.2c-.6-.3-1.4.1-1.4.8Z" fill="#fff"/>
+      </svg>
+      <span class="brand-name">Reel<em>Save</em></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#downloader" data-i18n="nav.download">Downloader</a>
+      <a href="#how" data-i18n="nav.how">How to use</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <div class="lang-pick">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M3 12h18"/>
+          <path d="M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9Z"/>
+        </svg>
+        <select id="langSelect" aria-label="Language" data-i18n-aria="a11y.lang">
+          <option value="en">English</option>
+          <option value="bn">বাংলা</option>
+          <option value="hi">हिन्दी</option>
+          <option value="es">Español</option>
+          <option value="pt">Português</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="ru">Русский</option>
+          <option value="ar">العربية</option>
+          <option value="tr">Türkçe</option>
+          <option value="id">Bahasa Indonesia</option>
+          <option value="zh">中文</option>
+          <option value="ja">日本語</option>
+        </select>
+      </div>
+    </nav>
+
+    <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO / DOWNLOADER ============ -->
+  <section class="hero" id="downloader">
+    <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <span class="hero-pill">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l9-11.5h-6.5L13 2Z"/></svg>
+        <span data-i18n="hero.pill">Free · No sign-up · Up to 4K quality</span>
+      </span>
+
+      <h1 data-i18n="hero.title">Free <span class="hl">Video</span> Downloader</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Save videos from Facebook, Instagram, YouTube and TikTok in the highest quality — free, fast and without any app.</p>
+
+      <ul class="platforms" aria-label="Supported platforms" data-i18n-aria="a11y.platforms">
+        <li class="plat plat-fb">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5H16.7V4.6c-.3 0-1.3-.13-2.4-.13-2.4 0-4 1.45-4 4.12V10.9H7.6V14h2.7v8h3.2Z"/></svg>
+          Facebook
+        </li>
+        <li class="plat plat-ig">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </li>
+        <li class="plat plat-yt">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3-5.2 3Z"/></svg>
+          YouTube
+        </li>
+        <li class="plat plat-tt">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.9 3.8 4 4.1v3c-1.5 0-2.9-.5-4-1.3v6.4c0 3.3-2.4 5.8-5.7 5.8S5 18.5 5 15.2c0-3 2.3-5.5 5.5-5.7v3.1c-1.4.2-2.4 1.3-2.4 2.6 0 1.5 1.1 2.7 2.6 2.7s2.6-1.2 2.6-2.7V3h3.3Z"/></svg>
+          TikTok
+        </li>
+      </ul>
+
+      <form class="dl-form" id="dlForm" novalidate>
+        <div class="input-wrap">
+          <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/>
+            <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.5-1.5"/>
+          </svg>
+          <input id="urlInput" name="url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+                 placeholder="Paste a Facebook, Instagram, YouTube or TikTok link…" data-i18n-ph="hero.placeholder" aria-label="Video link" data-i18n-aria="hero.inputAria">
+          <button type="button" class="paste-btn" id="pasteBtn" data-i18n-aria="hero.pasteAria" title="Paste" aria-label="Paste link">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="8" y="3" width="8" height="4" rx="1"/>
+              <path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/>
+            </svg>
+          </button>
+        </div>
+        <button type="submit" class="btn-download" id="dlBtn">
+          <span class="btn-spinner" id="dlSpinner" hidden aria-hidden="true"></span>
+          <span id="dlBtnText" data-i18n="hero.button">Download</span>
+        </button>
+      </form>
+
+      <div class="alert" id="alert" role="alert" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5"/><path d="M12 16.5h.01"/></svg>
+        <span id="alertText"></span>
+      </div>
+
+      <p class="hero-hint" data-i18n="hero.hint">Works with Facebook reels &amp; videos, Instagram reels &amp; posts, YouTube videos &amp; Shorts and TikTok videos. No login needed.</p>
+
+      <!-- Result card -->
+      <div class="result-card" id="result" hidden>
+        <div class="result-preview">
+          <video id="previewVideo" controls playsinline preload="none" data-i18n-aria="result.previewAria" aria-label="Video preview"></video>
+        </div>
+        <div class="result-info">
+          <h3 id="resTitle"></h3>
+          <div class="meta-row">
+            <span class="meta-chip plat-chip" id="resPlatform" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5H16.7V4.6c-.3 0-1.3-.13-2.4-.13-2.4 0-4 1.45-4 4.12V10.9H7.6V14h2.7v8h3.2Z"/></svg>
+              <span id="resPlatformText"></span>
+            </span>
+            <span class="meta-chip" id="resUploader" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.6-3.4 4.4-5 8-5s6.4 1.6 8 5"/></svg>
+              <span id="resUploaderText"></span>
+            </span>
+            <span class="meta-chip" id="resDuration" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span id="resDurationText"></span>
+            </span>
+          </div>
+          <div class="dl-options" id="dlOptions"></div>
+          <p class="result-note" data-i18n="result.note">Tip: the first button is the highest quality available for this video. If nothing happens after a few seconds, tap the button again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW TO ============ -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="how.title">How to download a video</h2>
+        <p class="section-sub" data-i18n="how.sub">Three easy steps — done in under a minute.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step-card">
+          <div class="step-visual">
+            <span class="step-num">1</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/>
+              <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.5-1.5"/>
+            </svg>
+          </div>
+          <h3 data-i18n="how.s1t">Copy the video link</h3>
+          <p data-i18n="how.s1d">Open Facebook, Instagram, YouTube or TikTok, find the video you want, tap Share and choose Copy link.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-visual">
+            <span class="step-num">2</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="8" y="3" width="8" height="4" rx="1"/>
+              <path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/>
+              <path d="m9 13 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3 data-i18n="how.s2t">Paste it above</h3>
+          <p data-i18n="how.s2d">Paste the copied link into the box at the top of this page and tap Download.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-visual">
+            <span class="step-num">3</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v11"/>
+              <path d="m7 11 5 5 5-5"/>
+              <path d="M5 20h14"/>
+            </svg>
+          </div>
+          <h3 data-i18n="how.s3t">Pick quality &amp; save</h3>
+          <p data-i18n="how.s3d">Wait a few seconds, then choose one of the two highest qualities available. The MP4 downloads to your device.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section section-tint" id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="features.title">Why use ReelSave?</h2>
+        <p class="section-sub" data-i18n="features.sub">The simple, fast way to save videos from four platforms in original quality.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l9-11.5h-6.5L13 2Z"/></svg>
+          </span>
+          <h3 data-i18n="features.f1t">Fast</h3>
+          <p data-i18n="features.f1d">Most links are ready in under 10 seconds — no queues, no waiting rooms.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3 5 6v5c0 4.4 2.9 8.2 7 9.5 4.1-1.3 7-5.1 7-9.5V6l-7-3Z"/>
+              <path d="m12 8 1.2 2.6 2.8.3-2.1 1.9.6 2.8L12 14.2 9.5 15.6l.6-2.8-2.1-1.9 2.8-.3L12 8Z"/>
+            </svg>
+          </span>
+          <h3 data-i18n="features.f2t">Highest quality</h3>
+          <p data-i18n="features.f2d">Full-quality video and audio streams are merged automatically — up to 4K, with nothing lost.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3 5 6v5c0 4.4 2.9 8.2 7 9.5 4.1-1.3 7-5.1 7-9.5V6l-7-3Z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </span>
+          <h3 data-i18n="features.f3t">Free &amp; private</h3>
+          <p data-i18n="features.f3d">No sign-up, unlimited downloads, and nothing is stored on our side.</p>
+        </article>
+      </div>
+
+      <div class="about" id="about">
+        <div class="about-text">
+          <h2 class="section-title left" data-i18n="about.title">What is ReelSave?</h2>
+          <p data-i18n="about.p">ReelSave is a free online video downloader for Facebook, Instagram, YouTube and TikTok. Paste a link and it finds the original video with sound in the best quality the platform offers — up to 4K — and saves it to your device as an MP4 file, so you can watch it offline, keep a backup or share it wherever you like.</p>
+        </div>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="about.l1">Highest quality — up to 4K, Full HD, HD or SD, whatever the platform provides</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="about.l2">Picture and sound together in one MP4 file, at full source quality</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="about.l3">Preview the video before you download it</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="about.l4">No app, plugin or account required</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="about.l5">Facebook, Instagram, YouTube and TikTok links all work</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="about.l6">Download links are temporary and never kept permanently</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <div class="container container-narrow">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="faq.title">Frequently asked questions</h2>
+        <p class="section-sub" data-i18n="faq.sub">Everything you need to know before downloading your first video.</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q1">How do I download a video with ReelSave?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a1">Open the app where the video is (Facebook, Instagram, YouTube or TikTok), tap Share on the video and choose Copy link. Paste the link in the box at the top of this page, tap Download, wait a few seconds, then pick one of the two qualities shown. The video is saved as an MP4 file on your device.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q2">Is ReelSave really free?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a2">Yes. ReelSave is completely free. There are no sign-ups, no hidden fees and no limit on how many videos you can save.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q3">Do I need to install an app or extension?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a3">No. Everything works in your browser — Chrome, Safari, Firefox, Edge, Opera or any other browser on Android, iPhone, tablet or computer.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q4">Can I download private videos?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a4">No. ReelSave can only download public videos. If a video is private, friends-only or needs a login, it cannot be opened and cannot be downloaded.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q5">Does the downloaded video include sound?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a5">Yes. Every file is a complete MP4 with picture and sound. ReelSave always offers the two highest qualities available for that video (up to 4K). When the best quality comes as separate video and audio streams, our server merges them automatically so nothing is lost.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q6">Why does a download take a few seconds to start?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a6">Our server first has to fetch the video from the platform and create a temporary download link. That usually takes 3–10 seconds. The actual download speed then depends on your internet connection.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q7">Is it legal to download videos?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a7">Downloading a video you own, or one you have permission to save, is generally fine. Videos made by other people are their copyrighted work — don't re-upload or use them commercially without permission.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span data-i18n="faq.q8">The link doesn't work. What should I do?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p data-i18n="faq.a8">Make sure the whole link was copied (for example facebook.com/reel/…, fb.watch/…, instagram.com/reel/…, youtube.com/watch?v=…, youtu.be/… or tiktok.com/@user/video/…). Open the video once in its app, copy the link again and paste it here. Videos that need a login or have been deleted cannot be downloaded.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="#top" aria-label="ReelSave">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#22c55e"/>
+          <path d="M12.6 9.8v12.4c0 .7.8 1.1 1.4.8l10-6.2c.6-.4.6-1.2 0-1.6l-10-6.2c-.6-.3-1.4.1-1.4.8Z" fill="#fff"/>
+        </svg>
+        <span class="brand-name">Reel<em>Save</em></span>
+      </a>
+      <p data-i18n="footer.desc">Free video downloader for Facebook, Instagram, YouTube and TikTok. Paste a link, pick the highest quality and save the MP4 to your device.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer.col1">Tool</h4>
+      <a href="#downloader" data-i18n="nav.download">Downloader</a>
+      <a href="#how" data-i18n="nav.how">How to use</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer.col2">Info</h4>
+      <a href="#about" data-i18n="footer.about">About ReelSave</a>
+      <a href="#faq" data-i18n="footer.legal">Usage &amp; copyright</a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p class="footer-disclaimer" data-i18n="footer.disclaimer">ReelSave is an independent tool and is not affiliated with Facebook, Instagram, YouTube or TikTok. Please download only videos you own or have permission to save.</p>
+    <p class="footer-copy">© <span id="year">2026</span> ReelSave · <span data-i18n="footer.rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/app.js"></script>
+</body>
+</html>
