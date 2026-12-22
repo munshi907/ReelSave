@@ -1,0 +1,6 @@
+bin/
+*.exe
+*.idsig
+public/_probe*.html
+reelsave-publish.zip
+start.bat

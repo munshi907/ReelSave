@@ -1,0 +1,12 @@
+# Netlify শুধু ফ্রন্টএন্ড (public/) দেখাবে, আর /api/* কলগুলো আপনার Render/Railway/VPS সার্ভারে পাঠাবে।
+# নিচের YOUR-APP-URL অংশটি আপনার আসল সার্ভারের লিংক দিয়ে বদলান, যেমন:
+# https://reelsave-xxxx.onrender.com
+
+[build]
+  publish = "public"
+
+[[redirects]]
+  from = "/api/*"
+  to = "https://YOUR-APP-URL/api/:splat"
+  status = 200
+  force = true
